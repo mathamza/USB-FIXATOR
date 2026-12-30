@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>USB Fixator — Download for Windows</title>
+  <style>
+    :root {
+      --bg: #0f1419;
+      --card: #161c24;
+      --line: #2b3441;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #10b981;
+      --accent-hover: #059669;
+      --blue: #2563eb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top, #17202b 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px;
+      line-height: 1.6;
+    }
+    .container {
+      width: 100%;
+      max-width: 820px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 40px 36px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(16, 185, 129, 0.12);
+      color: var(--accent);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      border-radius: 999px;
+      padding: 4px 14px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: 2.3rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 12px;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 580px;
+      margin: 0 auto 30px;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 28px;
+      border-radius: 10px;
+      font-size: 1rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: var(--accent);
+      color: #052e1e;
+    }
+    .btn-primary:hover { background: #34d399; }
+    .btn-secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--line);
+    }
+    .btn-secondary:hover { border-color: var(--blue); }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 32px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      text-align: left;
+      margin-top: 12px;
+    }
+    .feature {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 16px 18px;
+    }
+    .feature h3 {
+      font-size: 0.95rem;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+    .feature p {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .note {
+      margin-top: 26px;
+      font-size: 12.5px;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      padding-top: 18px;
+    }
+    .note a { color: var(--accent); text-decoration: none; }
+    .note a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 22px;
+      font-size: 12px;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="badge">Windows 10 / 11 • Portable EXE • Open Source</div>
+      <h1>USB Fixator</h1>
+      <p class="subtitle">
+        Offline USB scanner, cleaner, and vaccinator for Windows. Detect autorun worms,
+        shortcut viruses, RTLO spoofs, and packed executables — quarantine safely with full restore.
+      </p>
+
+      <div class="actions">
+        <a class="btn btn-primary"
+           href="https://github.com/mathamza/USB-FIXATOR/releases/latest/download/USB_Fixator.exe">
+          Download USB_Fixator.exe
+        </a>
+        <a class="btn btn-secondary"
+           href="https://github.com/mathamza/USB-FIXATOR/releases">
+          All Releases
+        </a>
+        <a class="btn btn-secondary"
+           href="https://github.com/mathamza/USB-FIXATOR">
+          View on GitHub
+        </a>
+      </div>
+
+      <div class="meta">
+        Version 3.1 • No Python required • ~64 MB • Light &amp; Dark Mode • EN / FR / AR
+      </div>
+
+      <div class="grid">
+        <div class="feature">
+          <h3>Quick &amp; Deep Scan</h3>
+          <p>Detects autorun.inf worms, malicious .lnk shortcuts, RTLO Unicode spoofs, nested ZIPs, and high-entropy packed PE files.</p>
+        </div>
+        <div class="feature">
+          <h3>Quarantine &amp; Restore</h3>
+          <p>Nothing is deleted automatically. Threats are moved to quarantine with SHA-256 tracking and one-click restore.</p>
+        </div>
+        <div class="feature">
+          <h3>USB Vaccination &amp; Protection</h3>
+          <p>Immunizes drives against autorun worms and includes a Windows USB Write-Protect (Read-Only) toggle.</p>
+        </div>
+        <div class="feature">
+          <h3>Authenticode &amp; VirusTotal</h3>
+          <p>Verifies digital signatures on Windows to reduce false positives, plus optional VirusTotal API v3 hash lookups.</p>
+        </div>
+      </div>
+
+      <div class="note">
+        First launch tip: Windows SmartScreen may show a warning because the binary is unsigned.
+        Click <strong>More info → Run anyway</strong>. See the
+        <a href="https://github.com/mathamza/USB-FIXATOR/blob/main/INSTALL_Guide.md">Installation Guide (EN / FR)</a>.
+      </div>
+    </div>
+
+    <footer>
+      USB Fixator • Released under MIT License • Hosted on GitHub
+    </footer>
+  </div>
+</body>
+</html>
