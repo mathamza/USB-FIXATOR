@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# PyInstaller build outputs
+build/
+dist/
+
+# Local test / runtime artifacts
+fakeusb/
+*.log
+.DS_Store
+Thumbs.db

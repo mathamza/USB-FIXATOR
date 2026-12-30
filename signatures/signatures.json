@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "updated": "2026-11-30",
+  "description": "USB Fixator local signature database (offline). Add your own known-bad SHA-256 hashes below: certutil -hashfile FILE SHA256 (Windows) or sha256sum FILE (Linux). Severity: critical|high|medium|low.",
+  "hashes": {
+    "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f": {
+      "name": "EICAR test file",
+      "severity": "critical",
+      "note": "Industry-standard harmless antivirus test string \u2014 proves the hash engine works"
+    }
+  },
+  "filenames": [
+    {
+      "pattern": "^(svchost|csrss|lsass|smss|services|winlogon|explorer|rundll32|rundll|spoolsv|dllhost|taskhostw|conhost|ctfmon)\\.exe$",
+      "severity": "critical",
+      "note": "Executable named like a Windows system binary \u2014 classic worm masquerade"
+    },
+    {
+      "pattern": "^(recycler|recycled|system volume information|found\\.\\d+)\\.(exe|com|scr|bat|pif|cmd|vbs|cpl)$",
+      "severity": "high",
+      "note": "Worm-style Recycler/System-Volume-Information executable name"
+    },
+    {
+      "pattern": "^(kavo|amvo|avpo|ntdelect|ntde1ect|tel\\.xls)\\.exe$",
+      "severity": "high",
+      "note": "Historic USB worm family name (Kido/Conficker era)"
+    },
+    {
+      "pattern": "^.+\\.(jpe?g|png|gif|bmp|pdf|docx?|xlsx?|pptx?|txt|mp3|mp4|avi|mkv|wav|zip|rar)\\.(exe|scr|com|pif|bat|cmd|vbs|vbe|js|jse|wsf|wsh|hta|jar)$",
+      "severity": "high",
+      "note": "Double extension \u2014 executable disguised as a document/media file"
+    }
+  ],
+  "autorun_patterns": [
+    {
+      "pattern": "(?i)^\\s*(open|shellexecute|shell)\\s*=\\s*.*\\.(exe|bat|cmd|com|pif|scr|vbs|vbe|js|jse|wsf|wsh|ps1|hta|jar|lnk)",
+      "severity": "high",
+      "note": "autorun.inf launches a program"
+    },
+    {
+      "pattern": "(?i)^\\s*shell\\\\[\\w.\\s]+\\\\command\\s*=\\s*.*\\.(exe|bat|cmd|com|pif|scr|vbs|js|hta|jar)",
+      "severity": "high",
+      "note": "autorun.inf context-menu command launches a program"
+    },
+    {
+      "pattern": "(?i)^\\s*icon\\s*=\\s*.*\\.(exe|scr)",
+      "severity": "medium",
+      "note": "autorun.inf icon points to an executable"
+    }
+  ],
+  "risky_extensions": [
+    ".exe",
+    ".scr",
+    ".com",
+    ".pif",
+    ".bat",
+    ".cmd",
+    ".vbs",
+    ".vbe",
+    ".js",
+    ".jse",
+    ".wsf",
+    ".wsh",
+    ".ps1",
+    ".hta",
+    ".jar",
+    ".msi",
+    ".lnk",
+    ".cpl",
+    ".gadget"
+  ]
+}
