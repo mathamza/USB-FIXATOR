@@ -1,5 +1,16 @@
 # USB Fixator
 
+<p align="center">
+  <a href="https://github.com/mathamza/USB-FIXATOR/releases/latest/download/USB_Fixator.exe">
+    <img src="https://img.shields.io/badge/Download-USB__Fixator.exe%20(Windows)-10b981?style=for-the-badge&logo=windows&logoColor=white" alt="Download USB_Fixator.exe" />
+  </a>
+  <a href="https://github.com/mathamza/USB-FIXATOR/releases">
+    <img src="https://img.shields.io/badge/Releases-Latest%20Version-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="All Releases" />
+  </a>
+</p>
+
+> **Download directly:** [**USB_Fixator.exe (Windows 10/11 — Portable, no Python required)**](https://github.com/mathamza/USB-FIXATOR/releases/latest/download/USB_Fixator.exe)
+
 **Offline USB scanner / cleaner / vaccinator for Windows** — detect and quarantine the
 malware families that ride on USB drives (autorun worms, shortcut viruses, folder.exe
 mimics, RTLO spoofed extensions, masqueraded executables), unhide what worms hid,
