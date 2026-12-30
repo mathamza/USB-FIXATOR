@@ -69,7 +69,7 @@ tests/test_usbfixator.py     unit tests
 
 ## Install
 
-See **[INSTALL_Guide.md](INSTALL_Guide.md)** (b Darija) — short version:
+See **[INSTALL_Guide.md](INSTALL_Guide.md)** (English & French) — short version:
 
 ```bat
 :: 1) install Python 3.10+ from python.org (tick "Add python.exe to PATH")
